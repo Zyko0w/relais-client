@@ -25,6 +25,7 @@
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
   "scripts": {
@@ -34,7 +35,8 @@
     "web": "expo start --web",
     "build:apk": "eas build -p android --profile preview",
     "build:dev": "eas build -p android --profile development",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
   },
   "private": true
 }
